@@ -255,7 +255,7 @@ tzdata==2026.6
 Unidecode==1.4.0
 uri-template==1.3.0
 uritemplate==4.2.0
-urllib3==2.8.0
+urllib3==2.8.1
 urwid-mitmproxy==2.1.2.1
 virtualenv==21.15.14
 wcwidth==0.9.5
